@@ -1,0 +1,1 @@
+I am responsible for: ทำหน้าที่สร้าง Method ให้ผ่าน Test
